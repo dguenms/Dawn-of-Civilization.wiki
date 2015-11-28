@@ -195,7 +195,7 @@
 		* Build the Statue of Liberty, the Empire State Building, the Pentagon and the United Nations by 1950 AD
 		* Secure 10 Oil resources by 2000 AD
 		
-NEW CIVILIZATIONS
+#NEW CIVILIZATIONS
 * Harappa
 	* Spawn: 3000 BC at Harappa
 	* Human player only
