@@ -1,6 +1,6 @@
 # China
 
-[Civilization Info](##civilization-info)
+[Civilization Info](#civilization-info)
 
 ## Civilization Info
 
