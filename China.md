@@ -12,11 +12,13 @@
 
 **Color:** Light Yellow / Black
 
-**Unique Unit:** Cho-Ko-Nu (Crossbowman): now requires Metallurgy and Construction
+**Unique Unit:** _Cho-Ko-Nu (Crossbowman):_ 
+* now requires Metallurgy and Construction
 
-**Unique Building:** Taixue (Library): +1 Statesman slot
+**Unique Building:** _Taixue (Library):_ 
+* +1 Statesman slot
 
-**Unique Power:** The Power of Invention: Before the Renaissance, technologies not discovered by anyone else cost -20% research
+**Unique Power:** _The Power of Invention:_ Before the Renaissance, technologies not discovered by anyone else cost -20% research
 
 ##Unique Historical Victory
 
