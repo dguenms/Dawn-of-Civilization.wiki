@@ -1,3 +1,5 @@
+[New Civilizations](https://github.com/dguenms/Dawn-of-Civilization/wiki/Civilizations#new-civilizations)
+
 #Civilizations
 * Egypt
 [Egypt](https://github.com/dguenms/Dawn-of-Civilization/wiki/Egypt)
