@@ -1,12 +1,8 @@
-# China
-
-**Jump to:**
-
-[Civilization Info](#civilization-info)
-
-[Unique Historical Victory](#unique-historical-victory)
-
-[Strategies](#strategies)
+|Contents|
+---
+|[Civilization Info](#civilization-info)|
+|[Unique Historical Victory](#unique-historical-victory)|
+|[Strategies](#strategies)|
 
 ## Civilization Info
 
