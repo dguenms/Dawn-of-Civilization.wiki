@@ -1,4 +1,8 @@
-[New Civilizations](https://github.com/dguenms/Dawn-of-Civilization/wiki/Civilizations#new-civilizations)
+**Jump to:**
+
+[Civilizations](#civilizations)
+
+[New Civilizations](#new-civilizations)
 
 #Civilizations
 * Egypt
