@@ -1,1 +1,0 @@
-You have to enslave people. It's immoral. I didn't try it.
