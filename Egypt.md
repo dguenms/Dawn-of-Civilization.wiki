@@ -1,6 +1,6 @@
 #Egypt
 
-[Civilization Info](https://github.com/dguenms/Dawn-of-Civilization/wiki/Egypt/##Civilization Info)
+[Civilization Info](https://github.com/dguenms/Dawn-of-Civilization/wiki/Egypt#civilization-info)
 
 [Unique Historical Victory](https://github.com/dguenms/Dawn-of-Civilization/wiki/Egypt/##Unique Historical Victory)
 
