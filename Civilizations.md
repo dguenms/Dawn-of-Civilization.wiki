@@ -1,8 +1,7 @@
-**Jump to:**
-
-[Civilizations](#civilizations)
-
-[New Civilizations](#new-civilizations)
+|Contents|
+---
+|[Civilizations](#civilizations)|
+|[New Civilizations](#new-civilizations)|
 
 #Civilizations
 * Egypt
