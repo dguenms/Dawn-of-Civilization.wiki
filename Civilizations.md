@@ -8,7 +8,7 @@
 	* Leaders: Ramesses II, Cleopatra, Baibars, Nasser
 	* Unique Building: Obelisk (Pagan Temple): +1 Priest slot, +25% culture
 	* Unique Power: enables Dynasticism, Slavery and Pantheon
-* China
+* [China](https://github.com/dguenms/Dawn-of-Civilization/wiki/China)
 	* Spawn: Chang'an
 	* Leaders: Qin Shi Huang, Tang Taizong, Hongwu, Mao Zedong
 	* Color: Light Yellow / Black
@@ -19,11 +19,11 @@
 		* Build two Confucian Academies and two Taoist Pagodas by 1000 AD
 		* Be the first to discover Compass, Paper, Gunpowder and Printing Press
 		* Experience four Golden Ages by 1800 AD
-* Babylonia
+* [Babylonia](https://github.com/dguenms/Dawn-of-Civilization/wiki/Babylonia)
 	* Leaders: Sargon (Gilgamesh), Hammurabi
 	* Unique Building: Ziggurat (Pagan Temple): +4 culture, +5% research, +5% culture
 	* Unique Power: The Power of the Cradle of Civilization: Starts with Animal Husbandry, Pottery and Archery
-* Greece
+* [Greece](https://github.com/dguenms/Dawn-of-Civilization/wiki/Greece)
 	* Unique Unit: Hoplite (Axeman): starts with Shock, Formation
 	* Unique Building: Odeon (Theater): requires Aesthetics, +1 happiness, +1 Statesman slot
 	* Unique Power: Expires after the Classical Era
@@ -31,7 +31,7 @@
 		* Be the first to discover Literature, Drama and Philosophy
 		* Build the Oracle, the Parthenon, the Colossus and the Temple of Artemis by 250 BC
 		* Control Egypt, Phoenicia, Babylonia and Persia by 330 BC
-* India
+* [India](https://github.com/dguenms/Dawn-of-Civilization/wiki/India)
 	* Spawn: Pataliputra
 	* Leaders: Ashoka, Chandragupta, Shahuji, Gandhi
 	* Color: Orange / Yellow
@@ -43,13 +43,13 @@
 		* Control the Buddhist and the Hindu shrine in 250 BC
 		* Build 20 temples by 700 AD
 		* Control 20% of the world's population in 1200 AD
-* Persia
+* [Persia](https://github.com/dguenms/Dawn-of-Civilization/wiki/Persia)
 	* Color: Light Orange / Red
 	* Coat of arms: Achaemenid Eagle
 	* Unique Unit: Immortal (Spearman): now starts with March
 	* Unique Building: Apothecary (Market): +2 food from improved Incense tiles, +1 food from improved Spice and Silk tiles
 	* Unique Power: No expansion stability penalties for low culture
-* Rome
+* [Rome](https://github.com/dguenms/Dawn-of-Civilization/wiki/Rome)
 	* Unique Unit: Legion (Swordsman): increased cost, +2 strength, +25% against Axeman, can build Roman Road (+1 movement with Masonry)
 	* Unique Building: Forum (Market): +25% Great People birth rate, +2 Statesman slots
 	* Unique Power: The Power of Infrastructure: +30% construction speed for buildings already present in your capital
@@ -57,7 +57,7 @@
 		* Build 6 Barracks, 5 Aqueducts, 4 Amphitheatres and 3 Forums by 100 AD
 		* Control the entire historical area of the Roman Empire in 320 AD
 		* Be the first to discover Theology, Machinery and Civil Service
-* Ethiopia
+* [Ethiopia](https://github.com/dguenms/Dawn-of-Civilization/wiki/Ethiopia)
 	* Leaders: Zara Yaqob, Haile Selassie
 	* Unique Unit: Askari (Musketman): +1 first strike, immune to first strikes, starts with Drill I and Drill II
 	* Unique Building: Stele (Pagan Temple): +2 Priest slots
@@ -66,7 +66,7 @@
 		* Found Catholicism
 		* Acquire three Incense resources by 600 AD
 		* Allow no European colonies in Ethiopia and Sub-Saharan Africa in 1500 AD and 1910 AD
-* Maya
+* [Maya](https://github.com/dguenms/Dawn-of-Civilization/wiki/Maya)
 	* Unique Unit: Holkan (Archer): requires Hunting, 25% retreat chance, +5 food for nearest city after victory
 	* Unique Building: Ball Court (Amphitheatre): requires Mathematics, +1 happiness, +2 experience for Melee and Archery units
 	* Unique Power: Expires with the Medieval Era
@@ -74,7 +74,7 @@
 		* Discover Calendar by 600 AD
 		* Build the Temple of Kukulkan by 900 AD
 		* Make contact with a European civilization before they discover America
-* Japan
+* [Japan](https://github.com/dguenms/Dawn-of-Civilization/wiki/Japan)
 	* Spawn: 525 AD
 	* Leaders: Kammu, Oda Nobunaga (Tokugawa), Meiji
 	* Unique Unit: Samurai (Heavy Swordsman): starts with Leadership
@@ -84,7 +84,7 @@
 		* Have an average city culture of 6000 by 1600 AD without ever losing a city
 		* Control or vassalize Korea, Manchuria, China, Indochina, Indonesia and the Philippines in 1940 AD
 		* Be the first to discover five Modern technologies
-* Vikings
+* [Vikings](https://github.com/dguenms/Dawn-of-Civilization/wiki/Vikings)
 	* Leaders: Ragnar, Gustav Adolph
 	* Color: Light Purple / Black
 	* Spawn: Oslo
@@ -94,7 +94,7 @@
 		* Control the core of another European civilization in 1050 AD
 		* Found a city in America by 1100 AD
 		* Acquire 3000 gold by pillaging, conquering cities and sinking ships by 1500 AD
-* Arabia
+* [Arabia](https://github.com/dguenms/Dawn-of-Civilization/wiki/Arabia)
 	* Leaders: Harun al-Rashid, Saladin
 	* Coat of arms: Shahada
 	* Spawn: 620 AD (in all scenarios)
@@ -104,7 +104,7 @@
 		* Be the most advanced civilization in 1300 AD
 		* Control or vassalize Spain, Egypt, the Maghreb, Mesopotamia and Persia in 1300 AD
 		* Spread Islam to 40% of the world population
-* Khmer
+* [Khmer](https://github.com/dguenms/Dawn-of-Civilization/wiki/Khmer)
 	* Color: Brownish Red / White
 	* Spawn: Angkor (moved to the coast)
 	* Unique Power: includes Rainforest, enables building Farms on Rainforest
@@ -112,7 +112,7 @@
 		* Build four Buddhist and Hindu monasteries and Angkor Wat by 1200 AD
 		* Have an average city size of 12 by 1450 AD
 		* Have 8000 culture by 1450 AD
-* Spain
+* [Spain](https://github.com/dguenms/Dawn-of-Civilization/wiki/Spain)
 	* Leaders: Isabella, Philip II, Franco
 	* Unique Unit: Conquistador (Cuirassier): can fortify, +50% attack against Spearman, Swordsman, Axeman, Heavy Swordsman
 	* Unique Building: Citadel (Castle): halved cost, no extra production with Stone, +5 experience for Siege units
@@ -120,7 +120,7 @@
 		* Be the first to found a city in America
 		* Control a total of 10 Silver and Gold resources by 1650 AD
 		* Spread Catholicism to 40% and allow no Protestant civilizations in Europe in 1650 AD
-* France
+* [France](https://github.com/dguenms/Dawn-of-Civilization/wiki/France)
 	* Leaders: Charlemagne, Louis XIV, Napoleon, De Gaulle
 	* Unique Unit: Heavy Cannon (Cannon): +25% against Gunpowder and Siege units
 	* Unique Building: Salon (Jail): +25% Great People birth rate, +25% culture, +2 Statesman slots, +1 happiness from Tea, Coffee, Tobacco
@@ -129,7 +129,7 @@
 		* Have 25000 culture in Paris in 1700 AD
 		* Control or vassalize 40% of Europe and North America in 1800 AD
 		* Build Notre Dame, Versailles, the Statue of Liberty and the Eiffel Tower by 1900 AD
-* England
+* [England](https://github.com/dguenms/Dawn-of-Civilization/wiki/England)
 	* Leaders: Alfred the Great, Elizabeth, Victoria, Churchill
 	* Color: Red / Yellow
 	* Unique Unit: Redcoat (Rifleman): deals collateral damage
@@ -138,20 +138,20 @@
 		* Colonize every continent by 1730 AD (North America: 5, Asia: 5, Africa: 4, South/Central America and Caribbean: 3, Australia/Oceania: 3)
 		* Have a total of 25 Frigates and Ships of the Line and sink 50 enemy ships by 1800 AD
 		* Be the first to enter the Industrial and Modern eras
-* Russia
+* [Russia](https://github.com/dguenms/Dawn-of-Civilization/wiki/Russia)
 	* Leaders: Yaroslav, Peter the Great, Catherine the Great, Nicholas II, Stalin
 	* Unique Building: Research Institute (Laboratory): requires Electricity, +1 Scientist Slot, +1 free Scientist
 	* Unique Historical Victory:
 		* Found seven colonies in Siberia by 1700 AD and build the Trans-Siberian Railway by 1920 AD
 		* Be the first to complete the Manhattan Project and the Apollo Program
 		* Have friendly relations with five Communist civilizations by 1950 AD
-* Mali
+* [Mali](https://github.com/dguenms/Dawn-of-Civilization/wiki/Mali)
 	* Name: Mandinka, Mande
 	* Unique Historical Victory:
 		* Conduct a trade mission to your holy city in 1350 AD
 		* Build the University of Sankore and settle a Great Prophet in its city by 1500 AD
 		* Have 5000 gold in 1500 AD and 15000 gold in 1700 AD
-* Portugal
+* [Portugal](https://github.com/dguenms/Dawn-of-Civilization/wiki/Portugal)
 	* Leaders: Afonso Henriques, Joao II, Maria II
 	* Unique Unit: Carrack (Caravel): cargo space 2 (all units), starts with Sentry
 	* Unique Building: Feitoria (Customs House): requires Astronomy and Banking, +1 commerce on water tiles
@@ -160,31 +160,31 @@
 		* Have 14 Open Border agreements by 1550 AD
 		* Acquire 12 Trading Company resources by 1650 AD
 		* Have 15 colonies in Brazil, Africa and Asia in 1700 AD
-* Inca
+* [Inca](https://github.com/dguenms/Dawn-of-Civilization/wiki/Inca)
 	* Unique Unit: Aucac (Axeman): +50% against Melee and Archery units, starts with Combat I
 	* Unique Building: Tambo (Castle): requires Construction, +2 culture
 	* Unique Historical Victory:
 		* Build five Tambos and a road along the Andean coast by 1500 AD
 		* Have 2500 gold in 1550 AD
 		* Control 60% of South America in 1700 AD
-* Mongolia
+* [Mongolia](https://github.com/dguenms/Dawn-of-Civilization/wiki/Mongolia)
 	* Unique Unit: Keshik (Knight): requires Feudalism, three moves, +1 first strike, causes collateral damage
 	* Unique Building: Ger (Stable): +2 experience for Mounted units, +2 food on improved Horse tiles, +1 food on improved Cow and Sheep tiles
 	* Unique Power: The Power of Terror: Approaching armies can send enemy cities into disorder
-* Aztecs
+* [Aztecs](https://github.com/dguenms/Dawn-of-Civilization/wiki/Aztecs)
 	* Unique Power: The Power of Flower Wars: Can enslave defeated enemy units, can sacrifice slaves to increase city happiness
 	* Unique Historical Victory:
 		* Make Tenochtitlan the largest city in the world in 1520 AD
 		* Build 6 Pagan Temples and 6 Sacrificial Altars by 1650 AD
 		* Enslave 20 Old World units
-* Turkey
+* [Turkey](https://github.com/dguenms/Dawn-of-Civilization/wiki/Turkey)
 	* Leaders: Mehmed II, Suleiman the Magnificent, Atatürk
 	* Unique Power: The Power of Devshirme: can conscript two additional units in cities with a non-state religion
 	* Unique Historical Victory:
 		* Have four non-obsolete wonders in your capital in 1550 AD
 		* Control the Eastern Mediterranean, the Black Sea, Cairo, Mecca, Baghdad and Vienna in 1700 AD
 		* Have more culture than all European civilizations combined in 1800 AD
-* Netherlands
+* [Netherlands](https://github.com/dguenms/Dawn-of-Civilization/wiki/Netherlands)
 	* Spawn: 1580 AD
 	* Unique Power: Double yield and commerce from Trading Company
 	* Unique Building: Dike (Levee): requires Replaceable Parts, requires coast or river, +1 production on water tiles
@@ -192,7 +192,7 @@
 		* Settle three Great Merchants in Amsterdam by 1745 AD
 		* Conquer four European colonies by 1745 AD
 		* Acquire seven Spice resources by 1775 AD
-* America
+* [America](https://github.com/dguenms/Dawn-of-Civilization/wiki/America)
 	* Unique Unit: Minuteman (Rifleman): costs 30 production less, starts with March
 	* Unique Building: Mall (Supermarket): requires Electricity, +10% commerce, +1 merchant slot, +1 happiness from Movies, Singles, Football Events
 	* Unique Historical Victory:
