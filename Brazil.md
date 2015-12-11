@@ -21,3 +21,7 @@
 ##Unique Historical Victory
 
 ## Strategies
+
+###Brazil UHV by epgquota
+
+You have to enslave people. It's immoral. I didn't try it.
