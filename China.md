@@ -1,5 +1,7 @@
 # China
 
+[Civilization Info](##civilization-info)
+
 ## Civilization Info
 
 **Spawn:** Chang'an
