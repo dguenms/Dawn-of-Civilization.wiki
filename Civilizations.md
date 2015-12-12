@@ -201,7 +201,7 @@
 		* Secure 10 Oil resources by 2000 AD
 		
 #NEW CIVILIZATIONS
-* Harappa
+* [Harappa](https://github.com/dguenms/Dawn-of-Civilization/wiki/harappa)
 	* Spawn: 3000 BC at Harappa
 	* Human player only
 	* Leader: Vatavelli
@@ -214,7 +214,7 @@
 		* Establish a trade connection with another civilization by 1600 AD
 		* Build three Baths and two Walls by 1500 AD
 		* Have a total population of 20 by 800 BC
-* Phoenicia (replaces Carthage)
+* [Phoenicia](https://github.com/dguenms/Dawn-of-Civilization/wiki/phoenicia-&-carthage) (replaces Carthage)
 	* Spawn: 1200 BC at Sur
 	* Leaders: Hiram, Hannibal
 	* Color: Middle Purple / Yellow
@@ -225,7 +225,7 @@
 		* Build a Palace and the Great Cothon in Carthage by 300 BC
 		* Control Italy and Iberia in 100 BC
 		* Have 5000 gold in 200 AD
-* Polynesia
+* [Polynesia](https://github.com/dguenms/Dawn-of-Civilization/wiki/polynesia)
 	* Spawn: 1000 BC on Tonga
 	* Human player only
 	* Leader: Aho'eitu
@@ -238,7 +238,7 @@
 		* Settle two of the following island groups by 800 AD: Hawaii, New Zealand, Marquesas, Easter Island
 		* Settle Hawaii, New Zealand, Marquesas and Easter Island by 1000 AD
 		* Build the Moai Statues by 1200 AD
-* Tamils
+* [Tamils](https://github.com/dguenms/Dawn-of-Civilization/wiki/tamils)
 	* Spawn: 300 BC at Tanjavur
 	* Leaders: Rajendra Chola, Krishna Deva Raya
 	* Color: Light Blue / Yellow
@@ -250,7 +250,7 @@
 		* Have 3000 gold and 2000 culture in 800 AD
 		* Control or vassalize the Deccan and Srivijaya in 1000 AD
 		* Acquire 4000 gold by trade by 1200 AD
-* Korea
+* [Korea](https://github.com/dguenms/Dawn-of-Civilization/wiki/korea)
 	* Spawn: 50 BC at Hanseong/Seoul
 	* Leader: Wang Kon
 	* Color: Light Red / White
@@ -262,7 +262,7 @@
 		* Build a Buddhist Stupa and a Confucian Academy by 1200 AD
 		* Be the first to discover Printing Press
 		* Sink 20 enemy ships
-* Byzantium
+* [Byzantium](https://github.com/dguenms/Dawn-of-Civilization/wiki/byzantium)
 	* Spawn: 330 AD at Constantinople
 	* Conditional: requires Greece to be dead and Rome to be alive and unstable
 	* Leaders: Justinian I, Basil II
@@ -275,7 +275,7 @@
 		* Have 5000 gold in 1000 AD
 		* Make Constantinople the largest and most cultured city in the world in 1200 AD
 		* Control three cities in the Balkans, Northern Africa and the Near East in 1450 AD
-* Tibet
+* [Tibet](https://github.com/dguenms/Dawn-of-Civilization/wiki/tibet)
 	* Spawn: 630 AD at Lhasa
 	* Leader: Songtsen Gampo, Lobsang Gyatso
 	* Color: Purple / Orange
@@ -287,7 +287,7 @@
 		* Acquire five cities by 1000 AD
 		* Spread Buddhism to 30% by 1400 AD
 		* Settle five Great Prophets in Lhasa by 1700 AD
-* Indonesia
+* [Indonesia](https://github.com/dguenms/Dawn-of-Civilization/wiki/indonesia)
 	* Spawn: 700 AD at Palembang (Sumatra)
 	* Leaders: Dharmasetu, Hayam Wuruk, Suharto
 	* Color: Blue / Green
@@ -299,7 +299,7 @@
 		* Have the largest population of the world in 1300 AD
 		* Acquire 10 different happiness resources by 1500 AD
 		* Control 9% of the world's population in 1940 AD
-* Moors
+* [Moors](https://github.com/dguenms/Dawn-of-Civilization/wiki/moors)
 	* Spawn: 711 AD at Cordoba
 	* Leaders: Abd-ar-Rahman, Yaqub al-Mansur
 	* Color: Light Brown / Black
@@ -311,7 +311,7 @@
 		* Control three cities in Iberia, the Maghreb and West Africa in 1200 AD
 		* Settle a total of five Great Prophets, Scientists or Engineers in Cordoba by 1300 AD
 		* Acquire 3000 gold through piracy by 1650 AD
-* Holy Roman Empire / Austria
+* [Holy Roman Empire / Austria](https://github.com/dguenms/Dawn-of-Civilization/wiki/holy-roman-empire-&-austria)
 	* Spawn: 840 AD at Frankfurt
 	* Leaders: Barbarossa, Charles V, Francis I
 	* Color: Lemon / Black
@@ -323,7 +323,7 @@
 		* Control the Apostolic Palace and the Church of the Holy Sepulchre in 1200 AD
 		* Found Protestantism
 		* Settle three Great Artists in Vienna by 1700 AD
-* Poland
+* [Poland](https://github.com/dguenms/Dawn-of-Civilization/wiki/poland)
 	* Spawn: 1025 AD at Krakow
 	* Leaders: Casimir III, Sobieski
 	* Color: Amaranth / White
@@ -335,11 +335,11 @@
 		* Have three cities with 12 population by 1400 AD
 		* Be the first to discover Liberalism
 		* Build three Christian cathedrals by 1600 AD
-* Seljuks
+* [Seljuks](https://github.com/dguenms/Dawn-of-Civilization/wiki/seljuks)
 	* Unplayable
 	* Spawn in 1040 AD and 1070 AD with armies in the Middle East
 	* Unique Unit: Ghulam Warrior (Knight): +50% against Pikeman
-* Italy
+* [Italy](https://github.com/dguenms/Dawn-of-Civilization/wiki/italy)
 	* Spawn: 1167 AD at Florence
 	* Conditional: requires at least one independent city on the Italian peninsula
 	* Leaders: Lorenzo de' Medici, Cavour
@@ -352,7 +352,7 @@
 		* Build San Marco Basilica, Sistine Chapel and the Leaning Tower by 1500 AD
 		* Have three cities with Influential culture by 1600 AD
 		* Control 65% of the Mediterranean by 1930 AD
-* Mughals
+* [Mughals](https://github.com/dguenms/Dawn-of-Civilization/wiki/mughals)
 	* Spawn: 1206 AD in Delhi
 	* Leaders: Muhammad ibn Tughluq, Akbar
 	* Color: Brownish Green / Yellow
@@ -364,7 +364,7 @@
 		* Build three Islamic Mosques by 1500 AD
 		* Build the Red Fort, Harmandir Sahib and Taj Mahal by 1660 AD
 		* Have 50000 culture in 1750 AD
-* Thailand
+* [Thailand](https://github.com/dguenms/Dawn-of-Civilization/wiki/thailand)
 	* Spawn: 1350 AD in Ayutthaya
 	* Leaders: Naresuan, Mongkut
 	* Color: Blue / Red
@@ -376,7 +376,7 @@
 		* Have Open Borders with 10 cilivizations by 1650 AD
 		* Make Ayutthaya the most populous city in the world in 1700 AD
 		* Allow no foreign powers in South Asia in 1900 AD
-* Congo
+* [Congo](https://github.com/dguenms/Dawn-of-Civilization/wiki/congo)
 	* Spawn: 1390 AD in Mbanza Kongo
 	* Leader: Mbemba
 	* Color: Khaki / Brown
@@ -387,7 +387,7 @@
 		* Have 15% of the votes in the Apostolic Palace by 1650 AD
 		* Acquire 1000 gold by slave trade by 1800 AD
 		* Enter the Industrial Era before anyone enters the Modern Era
-* Iran
+* [Iran](https://github.com/dguenms/Dawn-of-Civilization/wiki/iran)
 	* Spawn: 1500 AD in Esfahan
 	* Rebirth: of Persia
 	* Leaders: Abbas, Khomeini
@@ -400,7 +400,7 @@
 		* Have Open Borders with 6 European civilizations in 1650 AD
 		* Control Mesopotamia, Transoxania and Northwestern India in 1750 AD
 		* Have a city with 20000 culture in 1800 AD
-* Prussia/Germany
+* [Prussia/Germany](https://github.com/dguenms/Dawn-of-Civilization/wiki/prussia-&-germany)
 	* Spawn: 1700 AD in Berlin
 	* Leaders: Frederick, Bismarck
 	* Color: Dark Gray / Black
@@ -408,7 +408,7 @@
 	* Unique Unit: Panzer (Tank): +25% against Rifleman, Infantry, starts with Blitz, Leadership
 	* Unique Building: Assembly Plant (Factory): +1 free engineer, +25% military unit production
 	* Unique Power: The Power of Technique: free unit upgrades
-* Mexico
+* [Mexico](https://github.com/dguenms/Dawn-of-Civilization/wiki/mexico)
 	* Spawn: 1810 AD in Ciudad de México
 	* Rebirth: of Aztecs
 	* Leaders: Juarez, Santa Anna, Cardenas
@@ -421,7 +421,7 @@
 		* Build three Cathedrals of your state religion by 1880 AD
 		* Create three Great Generals by 1940 AD
 		* Make Mexico City the largest city in the world in 1960 AD
-* Argentina
+* [Argentina](https://github.com/dguenms/Dawn-of-Civilization/wiki/argentina)
 	* Spawn: 1810 at Buenos Aires
 	* Conditional: if controlling civilization is not stable
 	* Leaders: San Martin, Peron
@@ -434,7 +434,7 @@
 		* Experience 2 Golden Ages by 1930 AD
 		* Have 25000 culture in Buenos Aires in 1960 AD
 		* Experience 5 Golden Ages by 2000 AD
-* Colombia
+* [Colombia](https://github.com/dguenms/Dawn-of-Civilization/wiki/colombia)
 	* Spawn: 1814 in Bogotá
 	* Conditional: if controlling civilization is not stable
 	* Leaders: Bolivar
@@ -447,7 +447,7 @@
 		* Allow no European colonies in Peru, Gran Colombia, the Guayanas and the Caribbean in 1870 AD
 		* Control South America in 1920 AD
 		* Acquire 3000 gold by selling resources by 1950 AD
-* Brazil
+* [Brazil](https://github.com/dguenms/Dawn-of-Civilization/wiki/brazil)
 	* Spawn: 1822 AD at Rio de Janeiro
 	* Conditional: if controlling civilization is not stable
 	* Leaders: Dom Pedro II
@@ -460,7 +460,7 @@
 		* Control 10 Slave Plantations and 4 Pastures in 1880 AD
 		* Build Wembley, Cristo Redentor and the Three Gorges Dam
 		* Control 20 Forest Preserves and have a National Park in your capital by 1950 AD
-* Canada
+* [Canada](https://github.com/dguenms/Dawn-of-Civilization/wiki/canada)
 	* Spawn: 1867 at Montreal
 	* Leader: Trudeau
 	* Color: Pale Red / White
