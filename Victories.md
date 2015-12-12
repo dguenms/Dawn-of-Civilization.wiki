@@ -24,7 +24,7 @@ Apollo Program
 
 Win elections in the Apostolic Palace or United Nations
 
-#Doc Specific Victories
+#DoC Specific Victories
 
 Victory conditions introduced in this mod:
 
@@ -32,7 +32,9 @@ Victory conditions introduced in this mod:
 
 Three unique goals for each civilization in the game based on their historical or pseudo-historical achievements. Note: This doesn't mean you always have to play historically to accomplish them! 
 
-Upon completion of 2/3 goals, a civilization is rewarded with a golden age. 
+Upon completion of 2/3 goals, a civilization is rewarded with a golden age.
+
+[List of Civilizations](https://github.com/dguenms/Dawn-of-Civilization/wiki/Civilizations)
 
 ##Unique Religious Victories (URV)
 
